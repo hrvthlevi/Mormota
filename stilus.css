@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5f5cf;
+}
+main {
+  display: grid;
+  grid-template-areas:
+    "h h h"
+    "n n n"
+    "as ar ar"
+    "f f f";
+  width: 80%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+}
+
+header {
+  grid-area: h;
+}
+nav {
+  grid-area: n;
+  width: 100%;
+  background-color: #336347;
+}
+nav ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  padding: 0 10px;
+}
+
+nav li {
+  padding: 10px;
+  list-style-type: none;
+}
+
+nav li a {
+  text-decoration: none;
+  color: white;
+}
+
+nav li:hover {
+  background-color: #64a17d;
+}
+
+nav li:hover a {
+  color: #156837;
+}
+
+aside {
+  grid-area: as;
+}
+aside img {
+  width: 100%;
+  padding: 2px;
+  border: solid grey 1px;
+}
+.kepszoveg {
+  padding: 5px;
+}
+
+article {
+  grid-area: ar;
+  border: solid grey 1px;
+  border-radius: 3px;
+}
+
+article p {
+  padding: 10px;
+}
+
+article img {
+  width: 80%;
+  margin: 10% 10%;
+  padding: 2px;
+  border: solid grey 1px;
+}
+footer {
+  grid-area: f;
+  color: #156837;
+  text-align: center;
+  padding: 20px;
+}
+h1 {
+  color: #156837;
+  padding-bottom: 10px;
+  padding-top: 30px;
+}
+h2 {
+  color: #156837;
+  margin: 10px;
+  background-color: rgb(223, 220, 220);
+}
+@media screen and (max-width: 700px) {
+  main {
+    width: 100%;
+    grid-template-areas:
+      "h h "
+      "n n "
+      "ar ar"
+      "as as"
+      "f f ";
+  }
+}
+@media screen and (max-width: 500px) {
+  main {
+    width: 100%;
+    grid-template-areas:
+      "h"
+      "n"
+      "as"
+      "ar"
+      "ar"
+      "f";
+  }
+
+  nav ul {
+    grid-template-columns: 1fr;
+  }
+}
